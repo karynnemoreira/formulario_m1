@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário M1</title>
+</head>
+
+<body>
+
+    <main>
+        <!--Form: Serve para envolver tudo que for relacionado com o formulário-->
+        <!--Action: O atributo actiondefine para onde os dados do formulário devem ser enviados. -->
+
+        <form action="">
+
+            <!-- Fieldset: é usado para agrupar elementos relacionados de um formulário -->
+            <!-- Legend: é usada para definir uma legenda para o fieldset -->
+
+            <fieldset>
+                <legend> Preencha os campos:</legend>
+
+                <!--Label: Define um rótulo/etiqueta para aquele campo específico-->
+
+                <!-- input(entrada) é a tag mais importante do formulário. Ela especifica um campo onde o usuário vai inserir os dados. -->
+
+                <div>
+                    <!--Campo para Nome-->
+                    <label for="name">Nome:</label>
+                    <input type="text" name="name" id="name" placeholder="Digite seu nome" required />
+                </div>
+
+                <!--type = o tipo do input-->
+                <!--name: o nome dado para o input -->
+                <!--id: identificação para o input (identificação única)-->
+                <!--placeholder: É o texto que será exibido dentro do input-->
+
+                <div>
+                    <!--Campo para Email-->
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu email" required />
+                </div>
+
+                <div>
+                    <!--Campo para tipo de data-->
+                    <label for="dataNascimento">Data de nascimento:</label>
+                    <input type="date" name="dataNascimento" id="data" />
+                </div>
+
+                <div>
+                    <!--Selecionar uma opção, para cada opção, criar um option-->
+                    <label for="estados">Estado:</label>
+
+                    <select name="estado" id="estado">
+                        <option value="AC"> AC </option>
+                        <option value="SP"> SP </option>
+                        <option value="RJ"> RJ</option>
+                        <option value="PB"> PB</option>
+                    </select>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+
+                <input type="checkbox" name="novidades" id="novidades" />
+                <span> Quero receber novidades e mensagens sobre filmes</span>
+
+
+                <!--Required faz com que o campo seja obrigatório-->
+
+                <div>
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" pattern="{2}[0-9] {5}[0-9]-{4}[0-9] " required
+                        placeholder="99 99999-9999" />
+
+                </div>
+
+                <!--
+    []  do número 0 até o 9
+    {} quantidade de dígitos           
+    2 números(dígitos) que vai de 0 até 9 
+                    5 números(dígitos) que vai de 0 até 9 - 4 números(dígitos) que vai de 0 até 9 - ex: 99 99999-9999 -->
+
+                <div>
+                    <label for="senha"> Senha:</label>
+                    <input type="password" name="senha" id="senha" placeholder="Digite a sua senha" />
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+
+                <div>
+                    <!--Checked: Especifica que um elemento deve ser pré-selecionado (marcado) quando a página for carregada-->
+                    <input type="checkbox" name="ciente" id="ciente" />
+
+                    <span>Estou ciente dos dados cadastradosnque foram informados</span>
+
+                    <input type="checkbox" name="naoestouciente" id="naoestouciente" checked />
+                    <span>Não Estou ciente</span>
+
+                </div>
+
+
+                <!--Input do tipo Radio o, serve para selecionar apensar uma opção. Eles precisam ser do mesmo grupo, utilizamos o atributo "name" para a seleção dos grupos. Todos os name, precisam ser o mesmo-->
+
+                <div>
+                    <input type="radio" name="robo" id="sourobo" />
+                    <label for="sim">Sou um robô</label>
+
+                    <input type="radio" name="robo" id="naosourobo" />
+                    <label for="nao">Não sou um robô</label>
+
+                    <input type="radio" name="robo" id="talvez" />
+                    <label for="nao">Talvez eu seja um robô</label>
+
+                </div>
+
+            </fieldset>
+        </form>
+
+    </main>
+
+</body>
+
+</html>
